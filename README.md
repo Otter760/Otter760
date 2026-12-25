@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey, I'm Otter760 ⌨️
 
-<!--
-**Otter760/Otter760** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer · Automating my home lab
 
-Here are some ideas to get you started:
+**Languages:** Native Greek, conversational French
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Curious about:** web performance and Python
+
+**Currently:** Exploring Linux; Learning Swift and Haskell; Building a small CLI tool.
+
+**Who am I:** Embedded systems developer · C#.
+
+**Toolbox:** Kotlin, SQL & PostgreSQL, PHP, Python & Django, Rust, Python & Flask
+
+Feel free to reach out if something here resonates.
